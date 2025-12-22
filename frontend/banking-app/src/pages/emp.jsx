@@ -13,7 +13,7 @@ const Customer = () => {  // component name changed to Customer
     if (!search) return setMessage("Please enter User ID or Name");
 
     try {
-      const res = await axios.get(`http://localhost:5000/api/emp/user/${search}`);
+      const res = await axios.get(`${import.meta.env.VITE_BACKEND_URL}/api/emp/user/${search}`);
       console.log("Backend response:", res.data);
       if (res.data?.user) {
         setUser(res.data.user);
@@ -37,7 +37,7 @@ const Customer = () => {  // component name changed to Customer
     if (!user) return setMessage("Search a user first");
 
     try {
-      const res = await axios.post("http://localhost:5000/api/emp/transaction", {
+      const res = await axios.post(`${import.meta.env.VITE_BACKEND_URL}/api/emp/transaction`, {
         userId: user.id,
         amount: parseFloat(amount),
         type,

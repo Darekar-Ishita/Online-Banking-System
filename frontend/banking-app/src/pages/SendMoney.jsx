@@ -15,7 +15,7 @@ const SendMoney = () => {
     if(!recipient || !amount){ setStatus("Please enter recipient and amount"); return;}
     setSending(true);
     try{
-      await axios.post("http://localhost:5000/api/transactions",{
+      await axios.post(`${import.meta.env.VITE_BACKEND_URL}/api/transactions`,{
         userId,
         date: new Date().toISOString().slice(0,10),
         description: `Sent to ${recipient}`,

@@ -17,7 +17,7 @@ const Dashboard = () => {
 
   const fetchTransactions = async () => {
     try {
-      const res = await axios.get(`http://localhost:5000/api/transactions/${userId}`);
+      const res = await axios.get(`${import.meta.env.VITE_BACKEND_URL}/api/transactions/${userId}`);
       setTransactions(res.data);
       setLoading(false);
     } catch (err) {

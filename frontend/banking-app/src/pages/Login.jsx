@@ -11,7 +11,7 @@ const Login = () => {
     e.preventDefault();
     try {
       // Send login request
-      const res = await axios.post("http://localhost:5000/api/auth/login", { email, password });
+      const res = await axios.post(`${import.meta.env.VITE_BACKEND_URL}/api/auth/login`, { email, password });
 
       // Save user info to localStorage for Dashboard & other components
       localStorage.setItem("userId", res.data.user.id);

@@ -19,7 +19,7 @@ const Signup = () => {
       if (profile) formData.append("profile", profile);
 
       // Signup request
-      const signupRes = await axios.post("http://localhost:5000/api/auth/signup", formData, {
+      const signupRes = await axios.post(`${import.meta.env.VITE_BACKEND_URL}/api/auth/signup`, formData, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 

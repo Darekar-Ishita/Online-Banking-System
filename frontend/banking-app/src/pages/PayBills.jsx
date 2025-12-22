@@ -14,7 +14,7 @@ const PayBills = () => {
 
   const fetchBalance = async () => {
     try {
-      const res = await axios.get(`http://localhost:5000/api/transactions/${userId}`);
+      const res = await axios.get(`${import.meta.env.VITE_BACKEND_URL}/api/transactions/${userId}`);
       const transactions = res.data;
       const totalIncome = transactions.filter(t=>t.type==="Credit").reduce((s,t)=>s+parseFloat(t.amount||0),0);
       const totalExpenses = transactions.filter(t=>t.type==="Debit").reduce((s,t)=>s+parseFloat(t.amount||0),0);
@@ -30,7 +30,7 @@ const PayBills = () => {
     if(amount > balance){ setStatus("Insufficient balance!"); return; }
 
     try {
-      await axios.post("http://localhost:5000/api/transactions",{
+      await axios.post(`${import.meta.env.VITE_BACKEND_URL}/api/transactions`,{
         userId,
         date: new Date().toISOString().slice(0,10),
         description: `Paid ${bill}`,
