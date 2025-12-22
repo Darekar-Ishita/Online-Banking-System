@@ -12,7 +12,7 @@ const apiKey = process.env.OPENAI_API_KEY;
 const OpenAI = require("openai");
 
 
-
+const db = require("./db"); // <--- here
 
 
 const app = express();
