@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Online Banking System 🏦
 
 A secure and user-friendly **Online Banking System** built to handle basic banking operations for customers and employees. This system allows users to manage accounts, transfer funds, pay bills, and download account statements — all through an intuitive interface.  
