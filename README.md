@@ -1,111 +1,81 @@
+# Online Banking System
 
-# Online Banking System 🏦
+A full-stack web application that simulates essential digital banking operations through dedicated customer and employee interfaces. The platform enables customers to manage banking activities, perform transactions, and access account information, while employees can monitor customer details and transactions.
 
-A secure and user-friendly **Online Banking System** built to handle basic banking operations for customers and employees. This system allows users to manage accounts, transfer funds, pay bills, and download account statements — all through an intuitive interface.  
+Built using React, Node.js, Express.js, and MySQL, the application demonstrates full-stack development, database integration, and banking workflow management.
 
----
+## Key Features
 
-## **Features ✨**
+### Customer Portal
+- Secure customer registration and login.
+- Interactive banking dashboard.
+- Money transfers between accounts.
+- Utility bill payments.
+- Transaction history and PDF account statements.
+- Card details management.
+- Profile image upload.
+- Transaction and account notifications.
+- AI-powered banking chatbot.
 
-### Customer Features:
-- 💸 **Send Funds**: Transfer money to other accounts seamlessly.  
-- 🧾 **Pay Bills**: Pay utility bills directly through the platform.  
-- 📄 **Download Statements**: Download monthly transaction statements.  
-- 🔔 **Notifications**: Get notifications for transactions and updates (front-end based).  
+### Employee Portal
+- Dedicated employee login.
+- View customer information.
+- Access customer transaction records.
+- Employee dashboard for customer and transaction management.
 
-### Employee Features:
-- 📊 **View Customer Data**: Access customer account details efficiently.  
-- 💰 **Deposit & Withdraw**: Handle deposits and withdrawals for customers.  
-- 📄 **Transaction Tracking**: Monitor and fetch customer transactions.  
+## Technology Stack
 
-### General Features:
-- 🔐 **Secure Operations**: Authentication-free dashboard for demo access.  
-- 🖥️ **User-Friendly Interface**: Clean and responsive front-end layout.  
+| Layer | Technologies |
+|---|---|
+| Frontend | React (Vite), Tailwind CSS |
+| Routing | React Router |
+| API Communication | Axios |
+| Backend | Node.js, Express.js |
+| Database | MySQL |
+| Password Security | bcrypt |
+| File Handling | Multer |
+| AI Integration | OpenAI API |
+| Version Control | Git, GitHub |
 
----
+## Project Structure
 
-## **Technologies Used 🛠️**
-- **Frontend**: HTML, CSS, JavaScript  
-- **Backend**: Node.js / Express.js  
-- **Database**: MySQL  
-- **Version Control**: Git & GitHub  
+```text
+Online-Banking-System/
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── routes/
+│   └── uploads/
+├── frontend/
+│   └── banking-app/
+│       ├── public/
+│       └── src/
+│           ├── assets/
+│           ├── components/
+│           └── pages/
+└── README.md
+```
 
----
+## Application Overview
 
-## **System Overview 🖥️**
-This Online Banking System is designed to simulate a real-world banking environment.  
-- Customers can perform transactions and download statements.  
-- Employees can manage customer accounts and monitor transactions.  
-- Front-end notifications inform users of updates in real-time.  
+The system follows a client-server architecture. The React frontend provides customer and employee interfaces, while the Express backend processes application requests and interacts with the MySQL database.
 
-=======
-🌐 Online Banking System
+The application brings together account management, transaction processing, customer administration, and AI-based banking assistance in one platform.
 
-The Online Banking System is a modern full-stack web application that allows users to manage their banking activities digitally with security and simplicity. Built using React (Vite), Node.js/Express, and MySQL, this system provides a smooth user experience, fast performance, and realistic banking workflow.
+## Security
 
-It includes customer and employee dashboards, transaction features, card controls, notifications, and an AI-powered chatbot.
+- Password hashing using bcrypt.
+- Separate customer and employee access interfaces.
+- Backend-managed application operations.
+- Structured database integration.
 
+## Future Scope
 
-✅ Features
+- Payment gateway integration.
+- Enhanced transaction verification.
+- Improved notification services.
+- Additional banking and account management capabilities.
 
-👤 User Features
+## Author
 
-🔐 Secure Login & Signup with encrypted passwords
-
-💳 Card Details
-
-💸 Send Money & Pay Bills
-
-📊 Interactive Dashboard with transaction history
-
-🧾 Downloadable Account Statements (PDF)
-
-🔔 Notification System
-
-🤖 AI Chatbot for banking assistance
-
-🖼️ Profile Image Upload support
-
-🏢 Employee Features
-
-👨‍💼 Employee Login Access
-
-📁 View All Customers
-
-📊 View Customer Transactions
-
-🛠️ Employee Dashboard Panel
-
-🛠️ Tech Stack
-
-
-🎨 Frontend
-
-React (Vite)
-
-Tailwind CSS
-
-React Router
-
-Axios
-
-
-⚙️ Backend
-
-Node.js
-
-Express.js
-
-MySQL (mysql2)
-
-bcrypt (password hashing)
-
-Multer (image uploads)
-
-OpenAI API (chatbot)
-
-
-📌 Overview
-
-The system enables users to perform essential banking operations from any device with internet access. Employees can efficiently manage customer data and transactions while users enjoy a secure, interactive banking experience. The integrated AI chatbot provides instant banking assistance.
->>>>>>> 300d63e (Initial commit by Ishwari Darekar)
+Developed as a full-stack web development project using modern frontend and backend technologies.
